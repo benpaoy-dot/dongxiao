@@ -1,0 +1,24 @@
+{
+  "name": "gemini-4-neon-popup-book",
+  "version": "1.0.0",
+  "description": "Remotion 3D pop-up book motion graphics introducing Gemini 4 Neon, inspired by the tactile paper-craft aesthetic of motionface pop-up book animation.",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render src/index.ts Gemini4NeonPopupBook out/gemini-4-neon.mp4",
+    "still": "remotion still src/index.ts Gemini4NeonPopupBook",
+    "audio": "node scripts/generate-audio.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}
